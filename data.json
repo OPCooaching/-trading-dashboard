@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-03T21:06:32.989630+00:00",
+  "updated_at": "2026-12-04T10:45:46.235941+00:00",
   "signal_date": "2026-12-03",
   "tracking_start_date": "2026-08-09",
   "currency": "$",
   "status": "Aucun ordre à exécuter à la prochaine ouverture",
   "summary": {
     "initial_capital": 10000.0,
-    "equity": 9749.315038,
+    "equity": 9749.80184,
     "cash": -5.684341886080802e-14,
-    "invested": 9749.315038292723,
-    "return_pct": -2.5068496199999957,
+    "invested": 9749.801839997497,
+    "return_pct": -2.501981600000003,
     "max_drawdown_pct": -13.236195755894409,
     "open_positions": 10,
     "max_positions": 10,
@@ -67,8 +67,8 @@
       "name": "Fiserv",
       "progression_pct": 26.571309706131064,
       "technical_status": "VENTE",
-      "technical_since": "2026-01-06",
-      "technical_label": "Vente depuis 2026-01-06",
+      "technical_since": "2026-01-07",
+      "technical_label": "Vente depuis 2026-01-07",
       "instruction": "NE PAS ACHETER"
     },
     {
@@ -125,7 +125,7 @@
       "rank": 10,
       "symbol": "HD",
       "name": "Home Depot (The)",
-      "progression_pct": 18.676866763496534,
+      "progression_pct": 18.676868198156527,
       "technical_status": "VENTE",
       "technical_since": "2026-10-14",
       "technical_label": "Vente depuis 2026-10-14",
@@ -158,10 +158,10 @@
       "name": "Charles River Laboratories",
       "entry_date": "2026-08-11",
       "entry_price": 277.6085852050781,
-      "current_price": 359.75,
+      "current_price": 359.5400085449219,
       "shares": 3.573651889169194,
-      "current_value": 1285.6212671286175,
-      "return_pct": 28.944210691660977
+      "current_value": 1284.8708307684683,
+      "return_pct": 28.868944027513542
     },
     {
       "symbol": "HAS",
@@ -188,40 +188,40 @@
       "name": "Progressive Corporation",
       "entry_date": "2026-08-11",
       "entry_price": 214.79669815063477,
-      "current_price": 228.30999755859375,
+      "current_price": 228.3699951171875,
       "shares": 4.6049904842084945,
-      "current_value": 1051.365366206989,
-      "return_pct": 5.762392476191125
+      "current_value": 1051.6416543933888,
+      "return_pct": 5.79018576342103
     },
     {
       "symbol": "RVTY",
       "name": "Revvity",
       "entry_date": "2026-11-04",
       "entry_price": 169.36690246582032,
-      "current_price": 155.85499572753906,
+      "current_price": 155.86000061035156,
       "shares": 5.748515960668551,
-      "current_value": 895.9349304896872,
-      "return_pct": -8.43571236113193
+      "current_value": 895.9637011384161,
+      "return_pct": -8.432772009253553
     },
     {
       "symbol": "VLO",
       "name": "Valero Energy",
       "entry_date": "2026-08-12",
       "entry_price": 324.45239013671875,
-      "current_price": 356.8699951171875,
+      "current_price": 356.8599853515625,
       "shares": 3.0219431905264313,
-      "current_value": 1078.4408516475855,
-      "return_pct": 9.444261561775935
+      "current_value": 1078.4106027045164,
+      "return_pct": 9.441191784483859
     },
     {
       "symbol": "WELL",
       "name": "Welltower",
       "entry_date": "2026-08-11",
       "entry_price": 235.6936006164551,
-      "current_price": 250.50999450683594,
+      "current_price": 250.74000549316406,
       "shares": 4.1842704482437565,
-      "current_value": 1048.2015670046594,
-      "return_pct": 5.757506981206695
+      "current_value": 1049.1639951775235,
+      "return_pct": 5.854610446241049
     },
     {
       "symbol": "ZBRA",
@@ -580,7 +580,7 @@
     },
     {
       "date": "2026-12-03",
-      "equity": 9749.315038
+      "equity": 9749.80184
     }
   ]
 }
