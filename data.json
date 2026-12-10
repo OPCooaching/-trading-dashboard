@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-09T06:00:25.789390+00:00",
-  "signal_date": "2026-12-08",
+  "updated_at": "2026-12-10T09:53:20.485997+00:00",
+  "signal_date": "2026-12-09",
   "tracking_start_date": "2026-08-09",
   "currency": "$",
   "status": "Aucun ordre à exécuter à la prochaine ouverture",
   "summary": {
     "initial_capital": 10000.0,
-    "equity": 9589.679881,
+    "equity": 9585.947268,
     "cash": -5.684341886080802e-14,
-    "invested": 9589.6798810745,
-    "return_pct": -4.103201189999995,
+    "invested": 9585.947268004844,
+    "return_pct": -4.140527319999999,
     "max_drawdown_pct": -13.236195755894409,
     "open_positions": 10,
     "max_positions": 10,
@@ -35,17 +35,17 @@
       "rank": 1,
       "symbol": "FISV",
       "name": "Fiserv",
-      "progression_pct": 36.874190134515004,
+      "progression_pct": 39.20666002821855,
       "technical_status": "VENTE",
-      "technical_since": "2026-01-12",
-      "technical_label": "Vente depuis 2026-01-12",
+      "technical_since": "2026-01-13",
+      "technical_label": "Vente depuis 2026-01-13",
       "instruction": "NE PAS ACHETER"
     },
     {
       "rank": 2,
       "symbol": "PNR",
       "name": "Pentair",
-      "progression_pct": 30.88600382266511,
+      "progression_pct": 34.44549412907594,
       "technical_status": "VENTE",
       "technical_since": "2026-01-23",
       "technical_label": "Vente depuis 2026-01-23",
@@ -55,7 +55,7 @@
       "rank": 3,
       "symbol": "SWK",
       "name": "Stanley Black & Decker",
-      "progression_pct": 28.79892510646165,
+      "progression_pct": 33.34085036753176,
       "technical_status": "POINT_ENTREE",
       "technical_since": "2026-07-09",
       "technical_label": "Point d'entrée depuis 2026-07-09",
@@ -63,49 +63,49 @@
     },
     {
       "rank": 4,
-      "symbol": "CCI",
-      "name": "Crown Castle",
-      "progression_pct": 28.61082778211539,
-      "technical_status": "VENTE",
-      "technical_since": "2026-08-03",
-      "technical_label": "Vente depuis 2026-08-03",
-      "instruction": "NE PAS ACHETER"
-    },
-    {
-      "rank": 5,
       "symbol": "HAS",
       "name": "Hasbro",
-      "progression_pct": 28.551359147008213,
+      "progression_pct": 29.57565049217912,
       "technical_status": "POINT_ENTREE",
       "technical_since": "2026-10-14",
       "technical_label": "Point d'entrée depuis 2026-10-14",
       "instruction": "CONSERVER"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "symbol": "MAS",
       "name": "Masco",
-      "progression_pct": 18.75547605763741,
+      "progression_pct": 25.453429851744524,
       "technical_status": "POINT_ENTREE",
       "technical_since": "2026-10-15",
       "technical_label": "Point d'entrée depuis 2026-10-15",
       "instruction": "AUCUN ORDRE ACTIF"
     },
     {
-      "rank": 7,
-      "symbol": "CPRT",
-      "name": "Copart",
-      "progression_pct": 16.266380258969093,
+      "rank": 6,
+      "symbol": "HD",
+      "name": "Home Depot (The)",
+      "progression_pct": 21.55879252867927,
       "technical_status": "VENTE",
-      "technical_since": "2026-01-12",
-      "technical_label": "Vente depuis 2026-01-12",
+      "technical_since": "2026-10-14",
+      "technical_label": "Vente depuis 2026-10-14",
       "instruction": "NE PAS ACHETER"
+    },
+    {
+      "rank": 7,
+      "symbol": "LLY",
+      "name": "Lilly (Eli)",
+      "progression_pct": 19.73084931188833,
+      "technical_status": "POINT_ENTREE",
+      "technical_since": "2026-07-10",
+      "technical_label": "Point d'entrée depuis 2026-07-10",
+      "instruction": "AUCUN ORDRE ACTIF"
     },
     {
       "rank": 8,
       "symbol": "RCL",
       "name": "Royal Caribbean Group",
-      "progression_pct": 16.257417790638428,
+      "progression_pct": 19.38638111227302,
       "technical_status": "VENTE",
       "technical_since": "2026-11-23",
       "technical_label": "Vente depuis 2026-11-23",
@@ -113,23 +113,23 @@
     },
     {
       "rank": 9,
-      "symbol": "HD",
-      "name": "Home Depot (The)",
-      "progression_pct": 16.245301316650185,
+      "symbol": "CPRT",
+      "name": "Copart",
+      "progression_pct": 18.777456535210412,
       "technical_status": "VENTE",
-      "technical_since": "2026-10-14",
-      "technical_label": "Vente depuis 2026-10-14",
+      "technical_since": "2026-01-13",
+      "technical_label": "Vente depuis 2026-01-13",
       "instruction": "NE PAS ACHETER"
     },
     {
       "rank": 10,
-      "symbol": "JKHY",
-      "name": "Jack Henry & Associates",
-      "progression_pct": 16.222738799532067,
-      "technical_status": "POINT_ENTREE",
-      "technical_since": "2026-10-12",
-      "technical_label": "Point d'entrée depuis 2026-10-12",
-      "instruction": "AUCUN ORDRE ACTIF"
+      "symbol": "CMCSA",
+      "name": "Comcast",
+      "progression_pct": 18.635045546488627,
+      "technical_status": "VENTE",
+      "technical_since": "2026-06-12",
+      "technical_label": "Vente depuis 2026-06-12",
+      "instruction": "NE PAS ACHETER"
     }
   ],
   "positions": [
@@ -138,100 +138,100 @@
       "name": "Arch Capital Group",
       "entry_date": "2026-08-11",
       "entry_price": 99.00019660949707,
-      "current_price": 104.79000091552734,
+      "current_price": 103.63999938964844,
       "shares": 10.050736359107777,
-      "current_value": 1053.2166722726279,
-      "return_pct": 5.321667227262794
+      "current_value": 1041.6583101234473,
+      "return_pct": 4.165831012344734
     },
     {
       "symbol": "AMD",
       "name": "Advanced Micro Devices",
       "entry_date": "2026-08-11",
       "entry_price": 479.4873901367188,
-      "current_price": 418.9599914550781,
+      "current_price": 437.8500061035156,
       "shares": 2.072107811431261,
-      "current_value": 868.1302709712419,
-      "return_pct": -13.058065349899707
+      "current_value": 907.2724178823202,
+      "return_pct": -9.1380384914879
     },
     {
       "symbol": "CRL",
       "name": "Charles River Laboratories",
       "entry_date": "2026-08-11",
       "entry_price": 277.6085852050781,
-      "current_price": 341.69000244140625,
+      "current_price": 341.3399963378906,
       "shares": 3.573651889169194,
-      "current_value": 1221.081122734958,
-      "return_pct": 22.471015055007214
+      "current_value": 1219.8303227619087,
+      "return_pct": 22.345563322539984
     },
     {
       "symbol": "HAS",
       "name": "Hasbro",
       "entry_date": "2026-11-27",
       "entry_price": 112.3625,
-      "current_price": 117.08000183105469,
+      "current_price": 120.19999694824219,
       "shares": 4.377072319364298,
-      "current_value": 512.4676351658308,
-      "return_pct": 3.680066089447931
+      "current_value": 526.124079429824,
+      "return_pct": 6.442974313651195
     },
     {
       "symbol": "MCO",
       "name": "Moody's Corporation",
       "entry_date": "2026-08-13",
       "entry_price": 482.8100885849688,
-      "current_price": 503.5299987792969,
+      "current_price": 498.4599914550781,
       "shares": 2.0378522646873525,
-      "current_value": 1026.11974835041,
-      "return_pct": 3.7726605663266133
+      "current_value": 1015.7878224427693,
+      "return_pct": 2.727781114455974
     },
     {
       "symbol": "PGR",
       "name": "Progressive Corporation",
       "entry_date": "2026-08-11",
       "entry_price": 214.79669815063477,
-      "current_price": 231.57000732421875,
+      "current_price": 230.86000061035156,
       "shares": 4.6049904842084945,
-      "current_value": 1066.3776801561187,
-      "return_pct": 7.272560388219418
+      "current_value": 1063.108105995036,
+      "return_pct": 6.943656662864672
     },
     {
       "symbol": "RVTY",
       "name": "Revvity",
       "entry_date": "2026-11-04",
       "entry_price": 169.36690246582032,
-      "current_price": 155.05999755859375,
+      "current_price": 151.5399932861328,
       "shares": 5.748515960668551,
-      "current_value": 891.3648708268028,
-      "return_pct": -8.902771120935427
+      "current_value": 871.1300700849396,
+      "return_pct": -10.970761833643184
     },
     {
       "symbol": "VLO",
       "name": "Valero Energy",
       "entry_date": "2026-08-12",
       "entry_price": 324.45239013671875,
-      "current_price": 346.19000244140625,
+      "current_price": 347.55999755859375,
       "shares": 3.0219431905264313,
-      "current_value": 1046.1665205061363,
-      "return_pct": 6.168940218208729
+      "current_value": 1050.3065679215754,
+      "return_pct": 6.589087907830482
     },
     {
       "symbol": "WELL",
       "name": "Welltower",
       "entry_date": "2026-08-11",
       "entry_price": 235.6936006164551,
-      "current_price": 254.39999389648438,
+      "current_price": 252.41000366210938,
       "shares": 4.1842704482437565,
-      "current_value": 1064.4783764944516,
-      "return_pct": 7.399743405416137
+      "current_value": 1056.1517191644625,
+      "return_pct": 6.559631590640991
     },
     {
       "symbol": "ZBRA",
       "name": "Zebra Technologies",
       "entry_date": "2026-08-11",
       "entry_price": 381.8607864379883,
-      "current_price": 325.8399963378906,
+      "current_price": 323.6300048828125,
       "shares": 2.5788024583838074,
-      "current_value": 840.2769835959232,
-      "return_pct": -15.094999711001233
+      "current_value": 834.5778521985604,
+      "return_pct": -15.670863101748134
     }
   ],
   "recent_closed_trades": [
@@ -593,6 +593,10 @@
     {
       "date": "2026-12-08",
       "equity": 9589.679881
+    },
+    {
+      "date": "2026-12-09",
+      "equity": 9585.947268
     }
   ]
 }
