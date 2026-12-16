@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-15T15:35:38.014316+00:00",
+  "updated_at": "2026-12-16T09:35:31.573262+00:00",
   "signal_date": "2026-12-15",
   "tracking_start_date": "2026-08-09",
   "currency": "$",
   "status": "Aucun ordre à exécuter à la prochaine ouverture",
   "summary": {
     "initial_capital": 10000.0,
-    "equity": 9170.476666,
+    "equity": 9115.189633,
     "cash": -5.684341886080802e-14,
-    "invested": 9169.95714388633,
-    "return_pct": -8.295233339999996,
-    "max_drawdown_pct": -13.336819265050249,
+    "invested": 9176.40713950567,
+    "return_pct": -8.848103669999997,
+    "max_drawdown_pct": -13.859294847038516,
     "open_positions": 10,
     "max_positions": 10,
     "closed_trades": 3,
@@ -138,100 +138,100 @@
       "name": "Arch Capital Group",
       "entry_date": "2026-08-11",
       "entry_price": 99.00019660949707,
-      "current_price": 99.83999633789062,
+      "current_price": 100.36000061035156,
       "shares": 10.050736359107777,
-      "current_value": 1003.4654812864246,
-      "return_pct": 0.3465481286424543
+      "current_value": 1008.6919071345392,
+      "return_pct": 0.8691907134539267
     },
     {
       "symbol": "AMD",
       "name": "Advanced Micro Devices",
       "entry_date": "2026-08-11",
       "entry_price": 479.4873901367188,
-      "current_price": 408.47509765625,
+      "current_price": 408.5,
       "shares": 2.072107811431261,
-      "current_value": 846.4044406286629,
-      "return_pct": -15.233874424902282
+      "current_value": 846.4560409696702,
+      "return_pct": -15.228706728732943
     },
     {
       "symbol": "CRL",
       "name": "Charles River Laboratories",
       "entry_date": "2026-08-11",
       "entry_price": 277.6085852050781,
-      "current_price": 322.25,
+      "current_price": 321.4599914550781,
       "shares": 3.573651889169194,
-      "current_value": 1151.609321284773,
-      "return_pct": 15.503188034434356
+      "current_value": 1148.786105755753,
+      "return_pct": 15.220027427722416
     },
     {
       "symbol": "HAS",
       "name": "Hasbro",
       "entry_date": "2026-11-27",
       "entry_price": 112.3625,
-      "current_price": 117.9000015258789,
+      "current_price": 117.7300033569336,
       "shares": 4.377072319364298,
-      "current_value": 516.056833131933,
-      "return_pct": 4.406215911988753
+      "current_value": 515.3127388522998,
+      "return_pct": 4.255674221557548
     },
     {
       "symbol": "MCO",
       "name": "Moody's Corporation",
       "entry_date": "2026-08-13",
       "entry_price": 482.8100885849688,
-      "current_price": 462.8500061035156,
+      "current_price": 468.0799865722656,
       "shares": 2.0378522646873525,
-      "current_value": 943.2199331486042,
-      "return_pct": -4.6110923024569095
+      "current_value": 953.877860691117,
+      "return_pct": -3.5332439334067267
     },
     {
       "symbol": "PGR",
       "name": "Progressive Corporation",
       "entry_date": "2026-08-11",
       "entry_price": 214.79669815063477,
-      "current_price": 220.72000122070312,
+      "current_price": 220.11000061035156,
       "shares": 4.6049904842084945,
-      "current_value": 1016.4135052958252,
-      "return_pct": 2.2464002718864062
+      "current_value": 1013.6044582897948,
+      "return_pct": 1.9638234042389069
     },
     {
       "symbol": "RVTY",
       "name": "Revvity",
       "entry_date": "2026-11-04",
       "entry_price": 169.36690246582032,
-      "current_price": 146.82000732421875,
+      "current_price": 146.60000610351562,
       "shares": 5.748515960668551,
-      "current_value": 843.997155448745,
-      "return_pct": -13.743737767142584
+      "current_value": 842.7324749201666,
+      "return_pct": -13.87298774696728
     },
     {
       "symbol": "VLO",
       "name": "Valero Energy",
       "entry_date": "2026-08-12",
       "entry_price": 324.45239013671875,
-      "current_price": 329.260009765625,
+      "current_price": 331.0899963378906,
       "shares": 3.0219431905264313,
-      "current_value": 995.0050444238967,
-      "return_pct": 0.9768798825150027
+      "current_value": 1000.5351598847096,
+      "return_pct": 1.538096941415712
     },
     {
       "symbol": "WELL",
       "name": "Welltower",
       "entry_date": "2026-08-11",
       "entry_price": 235.6936006164551,
-      "current_price": 255.4199981689453,
+      "current_price": 253.8300018310547,
       "shares": 4.1842704482437565,
-      "current_value": 1068.7463502287922,
-      "return_pct": 7.830357398195176
+      "current_value": 1062.0933755393407,
+      "return_pct": 7.159110531835244
     },
     {
       "symbol": "ZBRA",
       "name": "Zebra Technologies",
       "entry_date": "2026-08-11",
       "entry_price": 381.8607864379883,
-      "current_price": 304.4200134277344,
+      "current_price": 304.1400146484375,
       "shares": 2.5788024583838074,
-      "current_value": 785.0390790086731,
-      "return_pct": -20.67646201034168
+      "current_value": 784.3170174682779,
+      "return_pct": -20.749422041965502
     }
   ],
   "recent_closed_trades": [
@@ -608,7 +608,7 @@
     },
     {
       "date": "2026-12-15",
-      "equity": 9170.476666
+      "equity": 9115.189633
     }
   ]
 }
