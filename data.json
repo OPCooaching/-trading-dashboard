@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-22T02:49:24.839964+00:00",
-  "signal_date": "2026-12-21",
+  "updated_at": "2026-12-23T01:35:34.811348+00:00",
+  "signal_date": "2026-12-22",
   "tracking_start_date": "2026-08-09",
   "currency": "$",
   "status": "Aucun ordre à exécuter à la prochaine ouverture",
   "summary": {
     "initial_capital": 10000.0,
-    "equity": 9695.795536,
+    "equity": 9696.47393,
     "cash": -5.684341886080802e-14,
     "invested": 9695.79553598529,
-    "return_pct": -3.042044640000008,
+    "return_pct": -3.0352606999999976,
     "max_drawdown_pct": -13.859294847038516,
     "open_positions": 10,
     "max_positions": 10,
@@ -35,7 +35,7 @@
       "rank": 1,
       "symbol": "PNR",
       "name": "Pentair",
-      "progression_pct": 30.563974030285635,
+      "progression_pct": 24.397316532899872,
       "technical_status": "VENTE",
       "technical_since": "2026-01-26",
       "technical_label": "Vente depuis 2026-01-26",
@@ -43,59 +43,59 @@
     },
     {
       "rank": 2,
-      "symbol": "FISV",
-      "name": "Fiserv",
-      "progression_pct": 17.444513601164502,
-      "technical_status": "VENTE",
-      "technical_since": "2026-01-26",
-      "technical_label": "Vente depuis 2026-01-26",
-      "instruction": "NE PAS ACHETER"
-    },
-    {
-      "rank": 3,
-      "symbol": "MGM",
-      "name": "MGM Resorts",
-      "progression_pct": 15.725662889517489,
-      "technical_status": "VENTE",
-      "technical_since": "2026-10-16",
-      "technical_label": "Vente depuis 2026-10-16",
-      "instruction": "NE PAS ACHETER"
-    },
-    {
-      "rank": 4,
       "symbol": "HRL",
       "name": "Hormel Foods",
-      "progression_pct": 12.817998353372161,
+      "progression_pct": 10.205993646457578,
       "technical_status": "VENTE",
       "technical_since": "2026-10-30",
       "technical_label": "Vente depuis 2026-10-30",
       "instruction": "NE PAS ACHETER"
     },
     {
-      "rank": 5,
-      "symbol": "SWK",
-      "name": "Stanley Black & Decker",
-      "progression_pct": 12.782903178539694,
-      "technical_status": "POINT_ENTREE",
-      "technical_since": "2026-07-09",
-      "technical_label": "Point d'entrée depuis 2026-07-09",
-      "instruction": "AUCUN ORDRE ACTIF"
+      "rank": 3,
+      "symbol": "FISV",
+      "name": "Fiserv",
+      "progression_pct": 9.956712718765237,
+      "technical_status": "VENTE",
+      "technical_since": "2026-01-26",
+      "technical_label": "Vente depuis 2026-01-26",
+      "instruction": "NE PAS ACHETER"
     },
     {
-      "rank": 6,
+      "rank": 4,
+      "symbol": "MGM",
+      "name": "MGM Resorts",
+      "progression_pct": 9.694917323225628,
+      "technical_status": "VENTE",
+      "technical_since": "2026-10-16",
+      "technical_label": "Vente depuis 2026-10-16",
+      "instruction": "NE PAS ACHETER"
+    },
+    {
+      "rank": 5,
       "symbol": "CMCSA",
       "name": "Comcast",
-      "progression_pct": 12.590582863457245,
+      "progression_pct": 9.019262049825215,
       "technical_status": "VENTE",
       "technical_since": "2026-06-12",
       "technical_label": "Vente depuis 2026-06-12",
       "instruction": "NE PAS ACHETER"
     },
     {
+      "rank": 6,
+      "symbol": "SWK",
+      "name": "Stanley Black & Decker",
+      "progression_pct": 7.729616417048302,
+      "technical_status": "POINT_ENTREE",
+      "technical_since": "2026-07-09",
+      "technical_label": "Point d'entrée depuis 2026-07-09",
+      "instruction": "AUCUN ORDRE ACTIF"
+    },
+    {
       "rank": 7,
       "symbol": "CPRT",
       "name": "Copart",
-      "progression_pct": 11.85212192707057,
+      "progression_pct": 6.8752148144010095,
       "technical_status": "VENTE",
       "technical_since": "2026-01-26",
       "technical_label": "Vente depuis 2026-01-26",
@@ -105,7 +105,7 @@
       "rank": 8,
       "symbol": "MAS",
       "name": "Masco",
-      "progression_pct": 11.463579959494318,
+      "progression_pct": 6.235115103650535,
       "technical_status": "POINT_ENTREE",
       "technical_since": "2026-10-15",
       "technical_label": "Point d'entrée depuis 2026-10-15",
@@ -113,22 +113,22 @@
     },
     {
       "rank": 9,
-      "symbol": "JKHY",
-      "name": "Jack Henry & Associates",
-      "progression_pct": 10.9901526660245,
-      "technical_status": "PAS_ENTREE",
-      "technical_since": "2026-12-15",
-      "technical_label": "Pas de point d'entrée",
-      "instruction": "NE PAS ACHETER"
+      "symbol": "ACGL",
+      "name": "Arch Capital Group",
+      "progression_pct": 5.969419717285218,
+      "technical_status": "POINT_ENTREE",
+      "technical_since": "2026-12-17",
+      "technical_label": "Point d'entrée depuis 2026-12-17",
+      "instruction": "CONSERVER"
     },
     {
       "rank": 10,
-      "symbol": "TGT",
-      "name": "Target Corporation",
-      "progression_pct": 10.67013225365676,
+      "symbol": "JKHY",
+      "name": "Jack Henry & Associates",
+      "progression_pct": 5.883806282399862,
       "technical_status": "POINT_ENTREE",
-      "technical_since": "2026-01-30",
-      "technical_label": "Point d'entrée depuis 2026-01-30",
+      "technical_since": "2026-12-22",
+      "technical_label": "Point d'entrée aujourd'hui",
       "instruction": "AUCUN ORDRE ACTIF"
     }
   ],
@@ -625,6 +625,10 @@
     {
       "date": "2026-12-21",
       "equity": 9695.795536
+    },
+    {
+      "date": "2026-12-22",
+      "equity": 9696.47393
     }
   ]
 }
