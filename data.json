@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-30T02:04:20.020685+00:00",
-  "signal_date": "2026-12-29",
+  "updated_at": "2026-12-31T01:51:24.573500+00:00",
+  "signal_date": "2026-12-30",
   "tracking_start_date": "2026-08-09",
   "currency": "$",
   "status": "Aucun ordre à exécuter à la prochaine ouverture",
   "summary": {
     "initial_capital": 10000.0,
-    "equity": 9845.154881,
+    "equity": 9780.94703,
     "cash": -5.684341886080802e-14,
-    "invested": 9853.721087939222,
-    "return_pct": -1.5484511899999998,
+    "invested": 9847.700405530102,
+    "return_pct": -2.19052970000001,
     "max_drawdown_pct": -13.859294847038516,
     "open_positions": 10,
     "max_positions": 10,
@@ -33,103 +33,103 @@
   "top10": [
     {
       "rank": 1,
-      "symbol": "MGM",
-      "name": "MGM Resorts",
-      "progression_pct": 29.409608812384192,
-      "technical_status": "VENTE",
-      "technical_since": "2026-10-16",
-      "technical_label": "Vente depuis 2026-10-16",
-      "instruction": "NE PAS ACHETER"
-    },
-    {
-      "rank": 2,
-      "symbol": "FISV",
-      "name": "Fiserv",
-      "progression_pct": 28.47889865084379,
-      "technical_status": "VENTE",
-      "technical_since": "2026-02-02",
-      "technical_label": "Vente depuis 2026-02-02",
-      "instruction": "NE PAS ACHETER"
-    },
-    {
-      "rank": 3,
-      "symbol": "CMCSA",
-      "name": "Comcast",
-      "progression_pct": 20.908670805238927,
-      "technical_status": "VENTE",
-      "technical_since": "2026-06-12",
-      "technical_label": "Vente depuis 2026-06-12",
-      "instruction": "NE PAS ACHETER"
-    },
-    {
-      "rank": 4,
-      "symbol": "OMC",
-      "name": "Omnicom Group",
-      "progression_pct": 18.593301812560004,
-      "technical_status": "POINT_ENTREE",
-      "technical_since": "2026-10-13",
-      "technical_label": "Point d'entrée depuis 2026-10-13",
-      "instruction": "AUCUN ORDRE ACTIF"
-    },
-    {
-      "rank": 5,
       "symbol": "TTWO",
       "name": "Take-Two Interactive",
-      "progression_pct": 17.88622517047862,
+      "progression_pct": 22.86571247751401,
       "technical_status": "VENTE",
       "technical_since": "2026-10-28",
       "technical_label": "Vente depuis 2026-10-28",
       "instruction": "NE PAS ACHETER"
     },
     {
-      "rank": 6,
+      "rank": 2,
+      "symbol": "FISV",
+      "name": "Fiserv",
+      "progression_pct": 20.853961851925384,
+      "technical_status": "VENTE",
+      "technical_since": "2026-02-03",
+      "technical_label": "Vente depuis 2026-02-03",
+      "instruction": "NE PAS ACHETER"
+    },
+    {
+      "rank": 3,
+      "symbol": "MGM",
+      "name": "MGM Resorts",
+      "progression_pct": 20.499485849464484,
+      "technical_status": "VENTE",
+      "technical_since": "2026-10-16",
+      "technical_label": "Vente depuis 2026-10-16",
+      "instruction": "NE PAS ACHETER"
+    },
+    {
+      "rank": 4,
       "symbol": "DIS",
       "name": "Walt Disney Company (The)",
-      "progression_pct": 16.691116820260167,
+      "progression_pct": 15.940847673469838,
       "technical_status": "POINT_ENTREE",
       "technical_since": "2026-10-02",
       "technical_label": "Point d'entrée depuis 2026-10-02",
       "instruction": "AUCUN ORDRE ACTIF"
     },
     {
-      "rank": 7,
+      "rank": 5,
+      "symbol": "CMCSA",
+      "name": "Comcast",
+      "progression_pct": 14.952850719610854,
+      "technical_status": "VENTE",
+      "technical_since": "2026-06-12",
+      "technical_label": "Vente depuis 2026-06-12",
+      "instruction": "NE PAS ACHETER"
+    },
+    {
+      "rank": 6,
       "symbol": "TGT",
       "name": "Target Corporation",
-      "progression_pct": 16.260002079640312,
+      "progression_pct": 13.41984590043872,
       "technical_status": "POINT_ENTREE",
-      "technical_since": "2026-02-02",
-      "technical_label": "Point d'entrée depuis 2026-02-02",
+      "technical_since": "2026-02-03",
+      "technical_label": "Point d'entrée depuis 2026-02-03",
       "instruction": "AUCUN ORDRE ACTIF"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "symbol": "CHRW",
       "name": "C.H. Robinson",
-      "progression_pct": 15.188080762938982,
+      "progression_pct": 12.75208723237473,
       "technical_status": "VENTE",
       "technical_since": "2026-08-14",
       "technical_label": "Vente depuis 2026-08-14",
       "instruction": "NE PAS ACHETER"
     },
     {
-      "rank": 9,
-      "symbol": "MAS",
-      "name": "Masco",
-      "progression_pct": 15.140380514553154,
+      "rank": 8,
+      "symbol": "OMC",
+      "name": "Omnicom Group",
+      "progression_pct": 11.769792739658147,
       "technical_status": "POINT_ENTREE",
-      "technical_since": "2026-10-15",
-      "technical_label": "Point d'entrée depuis 2026-10-15",
+      "technical_since": "2026-10-13",
+      "technical_label": "Point d'entrée depuis 2026-10-13",
       "instruction": "AUCUN ORDRE ACTIF"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "symbol": "JKHY",
       "name": "Jack Henry & Associates",
-      "progression_pct": 15.135018261210377,
+      "progression_pct": 11.408348518998256,
       "technical_status": "POINT_ENTREE",
       "technical_since": "2026-12-22",
       "technical_label": "Point d'entrée depuis 2026-12-22",
       "instruction": "AUCUN ORDRE ACTIF"
+    },
+    {
+      "rank": 10,
+      "symbol": "T",
+      "name": "AT&T",
+      "progression_pct": 10.420651516374058,
+      "technical_status": "VENTE",
+      "technical_since": "2026-12-23",
+      "technical_label": "Vente depuis 2026-12-23",
+      "instruction": "NE PAS ACHETER"
     }
   ],
   "positions": [
@@ -138,60 +138,60 @@
       "name": "Arch Capital Group",
       "entry_date": "2026-08-11",
       "entry_price": 99.00019660949707,
-      "current_price": 103.70999908447266,
+      "current_price": 103.58000183105469,
       "shares": 10.050736359107777,
-      "current_value": 1042.3618586013436,
-      "return_pct": 4.236185860134345
+      "current_value": 1041.0552904798315,
+      "return_pct": 4.105529047983136
     },
     {
       "symbol": "AMD",
       "name": "Advanced Micro Devices",
       "entry_date": "2026-08-11",
       "entry_price": 479.4873901367188,
-      "current_price": 484.1300048828125,
+      "current_price": 476.95001220703125,
       "shares": 2.072107811431261,
-      "current_value": 1003.1695648659304,
-      "return_pct": 0.4659158515075923
+      "current_value": 988.2918459564248,
+      "return_pct": -1.024065212884584
     },
     {
       "symbol": "CRL",
       "name": "Charles River Laboratories",
       "entry_date": "2026-08-11",
       "entry_price": 277.6085852050781,
-      "current_price": 361.3999938964844,
+      "current_price": 361.5799865722656,
       "shares": 3.573651889169194,
-      "current_value": 1291.5177709339066,
-      "return_pct": 29.53561350091252
+      "current_value": 1292.1610020997489,
+      "return_pct": 29.600127784467457
     },
     {
       "symbol": "HAS",
       "name": "Hasbro",
       "entry_date": "2026-11-27",
       "entry_price": 112.3625,
-      "current_price": 108.33000183105469,
+      "current_price": 106.37000274658203,
       "shares": 4.377072319364298,
-      "current_value": 474.1682523713932,
-      "return_pct": -4.068486729946041
+      "current_value": 465.5891946327685,
+      "return_pct": -5.804161750746073
     },
     {
       "symbol": "MCO",
       "name": "Moody's Corporation",
       "entry_date": "2026-08-13",
       "entry_price": 482.8100885849688,
-      "current_price": 486.1000061035156,
+      "current_price": 482.4100036621094,
       "shares": 2.0378522646873525,
-      "current_value": 990.5999983025852,
-      "return_pct": 0.18050772935094272
+      "current_value": 983.0803184706635,
+      "return_pct": -0.579966069170057
     },
     {
       "symbol": "PGR",
       "name": "Progressive Corporation",
       "entry_date": "2026-08-11",
       "entry_price": 214.79669815063477,
-      "current_price": 231.10000610351562,
+      "current_price": 232.3300018310547,
       "shares": 4.6049904842084945,
-      "current_value": 1064.2133290072145,
-      "return_pct": 7.0548368802703765
+      "current_value": 1069.877447628149,
+      "return_pct": 7.624620473941701
     },
     {
       "symbol": "RVTY",
@@ -208,30 +208,30 @@
       "name": "Valero Energy",
       "entry_date": "2026-08-12",
       "entry_price": 324.45239013671875,
-      "current_price": 366.07000732421875,
+      "current_price": 377.7099914550781,
       "shares": 3.0219431905264313,
-      "current_value": 1106.2427658893837,
-      "return_pct": 12.265705101816948
+      "current_value": 1141.41813667147,
+      "return_pct": 15.83543493403321
     },
     {
       "symbol": "WELL",
       "name": "Welltower",
       "entry_date": "2026-08-11",
       "entry_price": 235.6936006164551,
-      "current_price": 265.29998779296875,
+      "current_price": 263.0799865722656,
       "shares": 4.1842704482437565,
-      "current_value": 1110.0868988415484,
-      "return_pct": 12.001380888471136
+      "current_value": 1100.7978133386953,
+      "return_pct": 11.064165608661636
     },
     {
       "symbol": "ZBRA",
       "name": "Zebra Technologies",
       "entry_date": "2026-08-11",
       "entry_price": 381.8607864379883,
-      "current_price": 334.510009765625,
+      "current_price": 332.2099914550781,
       "shares": 2.5788024583838074,
-      "current_value": 862.6352355375851,
-      "return_pct": -12.835831097998751
+      "current_value": 856.7039426640191,
+      "return_pct": -13.43515302752387
     }
   ],
   "recent_closed_trades": [
@@ -645,6 +645,10 @@
     {
       "date": "2026-12-29",
       "equity": 9845.154881
+    },
+    {
+      "date": "2026-12-30",
+      "equity": 9780.94703
     }
   ]
 }
